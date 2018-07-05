@@ -1,1 +1,1 @@
-![](https://github.com/xiaoyusu/LiteOS/blob/master/doc/meta/DevGuide/icon_careful.png)
+![logo](https://github.com/xiaoyusu/LiteOS/blob/master/doc/meta/liteos%20%20logo0131.png)
